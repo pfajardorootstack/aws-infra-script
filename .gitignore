@@ -1,0 +1,26 @@
+# Reportes generados: contienen IDs de cuenta, costos y nombres de recursos.
+# La carpeta se crea sola al generar un reporte.
+reports/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Credenciales y variables locales
+.env
+.env.*
+*.pem
+credentials
+.aws/
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
